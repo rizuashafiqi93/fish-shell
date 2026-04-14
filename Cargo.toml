@@ -51,7 +51,7 @@ portable-atomic = { version = "1", default-features = false, features = [
     "fallback",
 ] }
 proc-macro2 = "1.0"
-rand = { version = "0.9.2", default-features = false, features = [
+rand = { version = "0.9.3", default-features = false, features = [
     "small_rng",
     "thread_rng",
 ] }
